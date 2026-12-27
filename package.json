@@ -1,0 +1,17 @@
+{
+  "name": "winter-foldbench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A live paper-tray designer. Size the tray, check the folds in 3D and print a full-scale template that fits your paper.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/foldbench/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/foldbench/geometry.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py foldbench"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
